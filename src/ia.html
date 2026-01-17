@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Página IA</title>
+
+    <link rel="stylesheet" href="./assets/styles/tailwind.css" />
+  </head>
+
+  <body class="bg-slate-50 text-slate-800">
+    <!-- Header simple -->
+    <header class="bg-white border-b">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="index.html" class="font-bold text-slate-900">Jornadas Gastronómicas</a>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm text-slate-600">
+          <a href="#beneficios" class="hover:text-slate-900">Beneficios</a>
+          <a href="#programa" class="hover:text-slate-900">Programa</a>
+          <a href="#entradas" class="hover:text-slate-900">Entradas</a>
+        </nav>
+
+        <a href="#entradas" class="btn-primary hidden md:inline-block">Reservar</a>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-16 grid gap-10 md:grid-cols-2 items-center">
+        <div>
+          <p class="inline-flex items-center gap-2 text-sm font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full">
+            Nuevo · Página generada con IA
+          </p>
+
+          <h1 class="mt-4 text-4xl md:text-5xl font-bold leading-tight">
+            Cocina en directo, ideas prácticas y sabor local
+          </h1>
+
+          <p class="mt-5 text-lg text-slate-600">
+            Una experiencia enfocada en técnicas reales, producto de temporada y ponencias breves
+            para aplicar desde el primer día.
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="ponente.html" class="btn-primary">Ver ponente</a>
+            <a href="#programa" class="inline-block px-6 py-3 rounded-lg font-semibold border border-slate-200 hover:bg-slate-50 transition">
+              Ver programa
+            </a>
+          </div>
+
+          <div class="mt-10 grid grid-cols-3 gap-4 max-w-md">
+            <div class="card p-4 text-center">
+              <p class="text-2xl font-bold text-blue-600">2</p>
+              <p class="text-sm text-slate-600">Días</p>
+            </div>
+            <div class="card p-4 text-center">
+              <p class="text-2xl font-bold text-blue-600">3</p>
+              <p class="text-sm text-slate-600">Ponentes</p>
+            </div>
+            <div class="card p-4 text-center">
+              <p class="text-2xl font-bold text-blue-600">6</p>
+              <p class="text-sm text-slate-600">Ponencias</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -inset-4 bg-gradient-to-tr from-blue-100 to-slate-100 rounded-3xl blur-2xl opacity-70"></div>
+          <img
+            src="./assets/images/hero-cocina.jpg"
+            alt="Imagen del evento"
+            class="relative rounded-2xl shadow-lg w-full object-cover"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section id="beneficios" class="py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="section-title">¿Qué te llevas de estas jornadas?</h2>
+        <p class="mt-3 text-slate-600 max-w-2xl">
+          Formato práctico, sesiones claras y material útil. La idea es que salgas con técnicas
+          aplicables, no solo teoría.
+        </p>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <article class="card p-6">
+            <h3 class="text-lg font-bold">Técnicas rápidas</h3>
+            <p class="mt-2 text-slate-600">
+              Trucos de preparación, tiempos y organización para cocinar mejor con menos esfuerzo.
+            </p>
+          </article>
+
+          <article class="card p-6">
+            <h3 class="text-lg font-bold">Producto local</h3>
+            <p class="mt-2 text-slate-600">
+              Cómo elegir ingredientes de temporada y sacarles el máximo sabor.
+            </p>
+          </article>
+
+          <article class="card p-6">
+            <h3 class="text-lg font-bold">Ponencias cortas</h3>
+            <p class="mt-2 text-slate-600">
+              Mensajes claros, demostraciones y ejemplos reales para aprender sin saturarte.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programa -->
+    <section id="programa" class="py-16 bg-white border-y">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex items-end justify-between gap-6 flex-wrap">
+          <div>
+            <h2 class="section-title">Programa</h2>
+            <p class="mt-3 text-slate-600 max-w-2xl">
+              Ejemplo de agenda. En tu documentación puedes indicar que adaptaste títulos/horas al contenido real de tu PEC2.
+            </p>
+          </div>
+          <a href="ponente.html" class="inline-block text-sm font-semibold text-blue-700 hover:text-blue-800">
+            Ver perfil del ponente →
+          </a>
+        </div>
+
+        <div class="mt-10 grid gap-4">
+          <include src="components/agenda-item.html"></include>
+          <include src="components/agenda-item.html"></include>
+          <include src="components/agenda-item.html"></include>
+        </div>
+      </div>
+    </section>
+
+    <!-- Entradas -->
+    <section id="entradas" class="py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="section-title">Entradas</h2>
+        <p class="mt-3 text-slate-600 max-w-2xl">
+          Bloque tipo “pricing” generado por IA y luego ajustado para ser responsive y coherente con el resto.
+        </p>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <article class="card p-6">
+            <h3 class="text-lg font-bold">Básica</h3>
+            <p class="mt-2 text-slate-600">Acceso a ponencias del día 1.</p>
+            <p class="mt-6 text-3xl font-bold">15€</p>
+            <a href="#" class="btn-primary mt-6 w-full text-center">Elegir</a>
+          </article>
+
+          <article class="card p-6 ring-2 ring-blue-600">
+            <h3 class="text-lg font-bold">Completa</h3>
+            <p class="mt-2 text-slate-600">Acceso completo a los 2 días.</p>
+            <p class="mt-6 text-3xl font-bold">25€</p>
+            <a href="#" class="btn-primary mt-6 w-full text-center">Elegir</a>
+          </article>
+
+          <article class="card p-6">
+            <h3 class="text-lg font-bold">Premium</h3>
+            <p class="mt-2 text-slate-600">Acceso + sesión de preguntas.</p>
+            <p class="mt-6 text-3xl font-bold">35€</p>
+            <a href="#" class="btn-primary mt-6 w-full text-center">Elegir</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-8 text-sm text-slate-500 flex flex-col md:flex-row gap-2 md:items-center md:justify-between">
+        <p>© Jornadas Gastronómicas</p>
+        <p>Página “IA” para la PEC 3</p>
+      </div>
+    </footer>
+  </body>
+</html>

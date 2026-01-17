@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portada</title>
+
+    <!-- Tailwind -->
+    <link rel="stylesheet" href="./assets/styles/tailwind.css" />
+  </head>
+
+  <body class="bg-slate-50 text-slate-800">
+
+    <!-- Hero -->
+    <include src="components/hero.html"></include>
+
+    <!-- Sección de estadísticas -->
+    <include src="components/stats.html"></include>
+
+    <!-- Enlace a la página generada con IA -->
+    <section class="py-16">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="section-title mb-4">Página generada con IA</h2>
+
+        <p class="text-slate-600 max-w-2xl mx-auto mb-8">
+          Esta página ha sido creada utilizando una herramienta de IA generativa a partir
+          de un diseño base y posteriormente revisada y adaptada para cumplir los requisitos
+          técnicos de la PEC 3.
+        </p>
+
+        <a
+          href="ia.html"
+          class="btn-primary"
+        >
+          Ver página IA
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer simple -->
+    <footer class="border-t bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-6 text-sm text-slate-500 text-center">
+        © Jornadas Gastronómicas
+      </div>
+    </footer>
+
+  </body>
+</html>
